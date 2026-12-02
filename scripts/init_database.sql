@@ -1,3 +1,9 @@
+/* 
+
+ADD A HEADER AND COMMENTS
+
+*/
+
 USE master;
 
 CREATE DATABASE DataWarehouse;
